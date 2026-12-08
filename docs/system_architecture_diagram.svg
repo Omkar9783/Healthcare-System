@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 1130" width="1050" height="1130">
+  <defs>
+    <style>
+      .box-peach { fill: #eed4bd; stroke: #222222; stroke-width: 1.8; rx: 3; ry: 3; }
+      .box-blue { fill: #cedbe6; stroke: #222222; stroke-width: 1.8; rx: 3; ry: 3; }
+      .box-rose { fill: #e3bebe; stroke: #222222; stroke-width: 1.8; rx: 3; ry: 3; }
+      .box-rose-outer { fill: #e8cdcd; stroke: #222222; stroke-width: 1.8; rx: 3; ry: 3; }
+      .box-rose-inner { fill: #deb5b5; stroke: #222222; stroke-width: 1.6; rx: 2; ry: 2; }
+      .title { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #111111; text-anchor: middle; }
+      .sub { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 10.5px; font-weight: 500; fill: #333333; text-anchor: middle; }
+      .edge-label { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 11px; font-weight: 600; fill: #222222; text-anchor: middle; }
+      .users-label { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #111111; text-anchor: middle; }
+      .caption { font-family: 'Times New Roman', Georgia, serif; font-size: 18px; font-weight: 700; fill: #111111; text-anchor: middle; }
+      .arrow { fill: none; stroke: #1a1a1a; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+    <marker id="arrowhead" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0, 9 3.5, 0 7" fill="#1a1a1a" />
+    </marker>
+  </defs>
+
+  <!-- Clean White Background -->
+  <rect x="0" y="0" width="1050" height="1130" fill="#ffffff" />
+
+  <!-- ================= TOP PIPELINE (PEACH) ================= -->
+
+  <!-- 1. Healthcare & Identity Sources -->
+  <rect class="box-peach" x="535" y="36" width="270" height="58" />
+  <text class="title" x="670" y="61">Healthcare &amp; Identity Sources</text>
+  <text class="sub" x="670" y="79">Aadhaar, Ration Card, Supporting Docs</text>
+
+  <!-- Arrow 1 -> 2 with edge label -->
+  <path class="arrow" d="M 670 94 L 670 150" marker-end="url(#arrowhead)" />
+  <rect x="515" y="110" width="310" height="20" fill="#ffffff" opacity="0.92" />
+  <text class="edge-label" x="670" y="124">Uploads, UIDAI QR Passes, Clinical &amp; Scheme Data</text>
+
+  <!-- 2. Data & Document Ingestion -->
+  <rect class="box-peach" x="535" y="152" width="270" height="56" />
+  <text class="title" x="670" y="177">Data &amp; Document Ingestion</text>
+  <text class="sub" x="670" y="195">Node.js/Express Gateway &amp; FastAPI Service</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <path class="arrow" d="M 670 208 L 670 248" marker-end="url(#arrowhead)" />
+
+  <!-- 3. Image & Data Preprocessing -->
+  <rect class="box-peach" x="535" y="250" width="270" height="56" />
+  <text class="title" x="670" y="275">Image &amp; Data Preprocessing</text>
+  <text class="sub" x="670" y="293">OpenCV Blur/Layout Check &amp; PII Masking</text>
+
+  <!-- Arrow 3 -> 4 -->
+  <path class="arrow" d="M 670 306 L 670 346" marker-end="url(#arrowhead)" />
+
+  <!-- 4. AI/ML Model Training & Inference -->
+  <rect class="box-peach" x="535" y="348" width="270" height="58" />
+  <text class="title" x="670" y="373">AI/ML Model Training &amp; Inference</text>
+  <text class="sub" x="670" y="391">YOLO11 Field Detection &amp; Multilingual PaddleOCR</text>
+
+  <!-- Arrow 4 -> 5 -->
+  <path class="arrow" d="M 640 406 Q 570 432 515 454" marker-end="url(#arrowhead)" />
+
+  <!-- ================= CORE PROCESSING HUB (BLUE-GREY) ================= -->
+
+  <!-- 5. Real-Time Verification & Eligibility Engine -->
+  <rect class="box-blue" x="360" y="456" width="300" height="62" />
+  <text class="title" x="510" y="483">Real-Time Verification &amp; Eligibility Engine</text>
+  <text class="sub" x="510" y="502">UIDAI PKI/QR, RCMS, FHIR R4 &amp; Scheme Rules</text>
+
+  <!-- ================= THREE DOWNSTREAM BRANCHES (ROSE/PINK) ================= -->
+
+  <!-- Branch Arrows from Core Hub -->
+  <!-- Left Branch Arrow -->
+  <path class="arrow" d="M 415 518 Q 295 546 232 574" marker-end="url(#arrowhead)" />
+  <!-- Middle Branch Arrow -->
+  <path class="arrow" d="M 550 518 L 550 646" marker-end="url(#arrowhead)" />
+  <!-- Right Branch Arrow -->
+  <path class="arrow" d="M 605 518 Q 725 540 785 566" marker-end="url(#arrowhead)" />
+
+  <!-- LEFT BRANCH: Access Control & Verification -->
+  <rect class="box-rose" x="115" y="576" width="225" height="54" />
+  <text class="title" x="227.5" y="600">Access Control &amp; Verification</text>
+  <text class="sub" x="227.5" y="618">JWT Auth &amp; Zero-PII Authorization</text>
+
+  <!-- Left Branch Splits -->
+  <path class="arrow" d="M 198 630 Q 145 654 120 680" marker-end="url(#arrowhead)" />
+  <path class="arrow" d="M 258 630 Q 305 654 326 680" marker-end="url(#arrowhead)" />
+
+  <rect class="box-rose" x="22" y="682" width="190" height="54" />
+  <text class="title" x="117" y="706">Emergency &amp; QR Pass</text>
+  <text class="sub" x="117" y="724">30-Min Break-Glass &amp; QR Token</text>
+
+  <rect class="box-rose" x="230" y="682" width="195" height="54" />
+  <text class="title" x="327.5" y="706">RBAC &amp; Consent Center</text>
+  <text class="sub" x="327.5" y="724">Role Access &amp; Time-Limited Consent</text>
+
+  <!-- MIDDLE BRANCH: Health Schemes & Analytics -->
+  <rect class="box-rose" x="445" y="648" width="210" height="58" />
+  <text class="title" x="550" y="673">Health Schemes &amp; Analytics</text>
+  <text class="sub" x="550" y="691">MJPJAY 2.0, PM-JAY &amp; Form Autofill</text>
+
+  <!-- RIGHT BRANCH: Tamper & Anomaly Detection -->
+  <rect class="box-rose" x="675" y="568" width="220" height="54" />
+  <text class="title" x="785" y="592">Tamper &amp; Anomaly Detection</text>
+  <text class="sub" x="785" y="610">dHash Duplicate &amp; Forgery Checks</text>
+
+  <!-- Arrow 6R -> 7R -->
+  <path class="arrow" d="M 785 622 L 785 662" marker-end="url(#arrowhead)" />
+
+  <rect class="box-rose" x="675" y="664" width="220" height="54" />
+  <text class="title" x="785" y="688">Live Verification &amp; Alert Feed</text>
+  <text class="sub" x="785" y="706">Scheme Status &amp; Missing Doc Alerts</text>
+
+  <!-- ================= USERS PORTAL CONTAINER ================= -->
+
+  <rect class="box-rose-outer" x="435" y="762" width="480" height="94" />
+
+  <!-- Inner Left: Clinical & Admin Dashboard -->
+  <rect class="box-rose-inner" x="452" y="782" width="188" height="54" />
+  <text class="title" x="546" y="806">Clinical &amp; Admin Dashboard</text>
+  <text class="sub" x="546" y="824">Doctor, Nurse, Lab, Pharmacy, Admin</text>
+
+  <!-- Center Label: Users -->
+  <text class="users-label" x="675" y="814">Users</text>
+
+  <!-- Inner Right: Patient & Scheme Portal -->
+  <rect class="box-rose-inner" x="710" y="782" width="188" height="54" />
+  <text class="title" x="804" y="806">Patient &amp; Scheme Portal</text>
+  <text class="sub" x="804" y="824">Health ID, Docs, AI Scheme Assistant</text>
+
+  <!-- Arrows into Users Portals -->
+  <!-- Middle -> Admin Dashboard -->
+  <path class="arrow" d="M 545 706 L 545 780" marker-end="url(#arrowhead)" />
+  <!-- Middle -> Patient Portal -->
+  <path class="arrow" d="M 595 706 Q 685 742 758 780" marker-end="url(#arrowhead)" />
+  <!-- Right -> Patient Portal -->
+  <path class="arrow" d="M 804 718 L 804 780" marker-end="url(#arrowhead)" />
+
+  <!-- ================= BOTTOM FEEDBACK & IMPROVEMENT (PEACH) ================= -->
+
+  <!-- Arrows from Users into Feedback -->
+  <path class="arrow" d="M 546 836 Q 570 875 615 896" marker-end="url(#arrowhead)" />
+  <path class="arrow" d="M 804 836 Q 785 875 745 896" marker-end="url(#arrowhead)" />
+
+  <!-- 9. Admin Review & Audit Reports -->
+  <rect class="box-peach" x="565" y="898" width="250" height="56" />
+  <text class="title" x="690" y="923">Admin Review &amp; Audit Reports</text>
+  <text class="sub" x="690" y="941">Manual Verification &amp; Immutable Logs</text>
+
+  <!-- Arrow 9 -> 10 -->
+  <path class="arrow" d="M 690 954 L 690 992" marker-end="url(#arrowhead)" />
+
+  <!-- 10. Continuous Improvement -->
+  <rect class="box-peach" x="565" y="994" width="250" height="56" />
+  <text class="title" x="690" y="1019">Continuous Improvement</text>
+  <text class="sub" x="690" y="1037">YOLO11/OCR Retraining &amp; Rule Updates</text>
+
+  <!-- Curved Feedback Loop Arrow back to AI/ML Model Training & Inference -->
+  <path class="arrow" d="M 815 1022 C 975 1022, 975 377, 807 377" marker-end="url(#arrowhead)" />
+
+  <!-- Figure Caption -->
+  <text class="caption" x="525" y="1102">Fig 1.1: System Architecture Diagram</text>
+</svg>
